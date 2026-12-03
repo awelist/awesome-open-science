@@ -45,6 +45,7 @@
 - **[PANGAEA](https://www.pangaea.de/)** - A data publisher for Earth and environmental sciences.
 - **[Global Biodiversity Information Facility (GBIF)](https://www.gbif.org/)** - An open-access platform for biodiversity data.
 - **[OpenNeuro](https://openneuro.org/)** - A data-sharing platform for neuroimaging datasets.
+- **[USAspending Federal Contracts & Grants MCP](https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp)** - Keyless remote MCP server over USAspending.gov API v2 for U.S. federal contracts, grants, agency budgets, and NAICS spending.
 
 ## Open Source Research Tools
 
@@ -53,6 +54,7 @@
 - **[GNU Octave](https://www.gnu.org/software/octave/)** - An open-source tool for numerical computations.
 - **[OpenRefine](https://openrefine.org/)** - A tool for cleaning and transforming research data.
 - **[PLOS Computational Biology](https://journals.plos.org/ploscompbiol/)** - A journal promoting open computational biology tools and resources.
+- **[Crossref DOI & Scholarly Metadata MCP](https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp)** - Keyless remote MCP server for the live Crossref REST API covering DOI resolution, scholarly works search, journal metadata, and research funder lookup.
 
 ## Reproducibility and Collaboration Tools
 
