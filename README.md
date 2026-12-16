@@ -59,6 +59,7 @@
 - **[Code Ocean](https://codeocean.com/)** - A platform for sharing and executing research code.
 - **[Protocol.io](https://www.protocols.io/)** - A platform for sharing and following research protocols.
 - **[Binder](https://mybinder.org/)** - A tool to make research repositories interactive and reproducible.
+- **[NeoMundi Station public resources](https://github.com/neomundi-io/neomundi-station-public)** - Protocols, record schemas, and examples for reproducible AI observation campaigns.
 - **[Overleaf](https://www.overleaf.com/)** - A collaborative tool for writing and publishing scientific papers.
 - **[ResearchGate](https://www.researchgate.net/)** - A platform for sharing research outputs and collaboration.
 
