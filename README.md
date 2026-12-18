@@ -45,6 +45,7 @@
 - **[PANGAEA](https://www.pangaea.de/)** - A data publisher for Earth and environmental sciences.
 - **[Global Biodiversity Information Facility (GBIF)](https://www.gbif.org/)** - An open-access platform for biodiversity data.
 - **[OpenNeuro](https://openneuro.org/)** - A data-sharing platform for neuroimaging datasets.
+- **[Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/)** - An open research-data portal with a CKAN instance (https://ckan.saudiwe.com) publishing 19 official Saudi AI indicators under CC BY 4.0 (Zenodo DOI 10.5281/zenodo.25322396).
 
 ## Open Source Research Tools
 
