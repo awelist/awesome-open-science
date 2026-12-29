@@ -59,7 +59,7 @@
 - **[Code Ocean](https://codeocean.com/)** - A platform for sharing and executing research code.
 - **[Protocol.io](https://www.protocols.io/)** - A platform for sharing and following research protocols.
 - **[Binder](https://mybinder.org/)** - A tool to make research repositories interactive and reproducible.
-- **[NooScience](https://nooscience.org/)** - A platform for finding research tasks linked to published papers and submitting contributions for review.
+- **[NooScience](https://nooscience.org/)** - Living pages for research papers: a plain-language summary, the paper's data and code, questions to the authors and what later studies found.
 - **[Overleaf](https://www.overleaf.com/)** - A collaborative tool for writing and publishing scientific papers.
 - **[ResearchGate](https://www.researchgate.net/)** - A platform for sharing research outputs and collaboration.
 
